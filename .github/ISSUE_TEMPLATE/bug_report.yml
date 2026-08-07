@@ -1,0 +1,86 @@
+name: Bug report
+description: Something in the Zovos platform is broken or behaves incorrectly.
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug.
+
+        **This repository is public.** Anything you write here is visible to
+        everyone and indexed by search engines. Do not include customer names,
+        account or loan numbers, examination material, screenshots of live
+        tenant data, credentials, API keys, tokens, or session identifiers.
+
+        If reproducing the problem requires any of that, email
+        **support@zovos.ai** instead. If you have found a security
+        vulnerability, do not file it here — see
+        [SECURITY.md](https://github.com/zovos-ai-inc/zovos/blob/main/SECURITY.md).
+
+  - type: checkboxes
+    id: preflight
+    attributes:
+      label: Preflight
+      options:
+        - label: I searched existing issues and this has not already been reported.
+          required: true
+        - label: This report contains no sensitive information (account data, customer names, credentials).
+          required: true
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you do, and what did the platform do? Include the steps to reproduce it if you know them.
+      placeholder: |
+        1. Went to ...
+        2. Clicked ...
+        3. Saw ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      description: Which part of the platform is affected? Pick the closest match.
+      options:
+        - Risk (risk register, assessments, acceptances)
+        - Policies (policy lifecycle, attestations)
+        - Drafts (document drafting, editor, redlines)
+        - Audit (audit trail, engagements, workpapers)
+        - Integrations (connectors, external systems)
+        - Auth (sign-in, SSO, roles, permissions)
+        - UI (layout, navigation, accessibility, display)
+        - Not sure
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: Shown in the platform under Help. Leave blank if you cannot find it.
+      placeholder: e.g. 2026.08.06-a1b2c3d
+
+  - type: input
+    id: report-id
+    attributes:
+      label: Report id (optional)
+      description: If you already reported this in the app, the BR- id from that report.
+      placeholder: BR-000000
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Anything else?
+      description: Browser and operating system, how often it happens, whether it started recently. Screenshots are welcome as long as they show no real data.

@@ -1,0 +1,64 @@
+name: Feature request
+description: Something the Zovos platform should do and doesn't.
+title: "[Feature]: "
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the suggestion.
+
+        **This repository is public.** Describe the problem in general terms —
+        do not include customer names, account data, examination material,
+        screenshots of live tenant data, or credentials. If your use case can
+        only be explained with that detail, email **support@zovos.ai**.
+
+  - type: checkboxes
+    id: preflight
+    attributes:
+      label: Preflight
+      options:
+        - label: I searched existing issues and this has not already been requested.
+          required: true
+        - label: This report contains no sensitive information (account data, customer names, credentials).
+          required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem are you trying to solve?
+      description: The situation you are in and why it is hard today. Focus on the problem rather than a specific solution.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What would you like the platform to do?
+      description: Your proposed behaviour, and any alternatives or workarounds you have tried.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      description: Which part of the platform would this affect? Pick the closest match.
+      options:
+        - Risk (risk register, assessments, acceptances)
+        - Policies (policy lifecycle, attestations)
+        - Drafts (document drafting, editor, redlines)
+        - Audit (audit trail, engagements, workpapers)
+        - Integrations (connectors, external systems)
+        - Auth (sign-in, SSO, roles, permissions)
+        - UI (layout, navigation, accessibility, display)
+        - Not sure
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Anything else?
+      description: Regulatory driver, examiner expectation, or how often this comes up.

@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security vulnerability
+    url: https://github.com/zovos-ai-inc/zovos/blob/main/SECURITY.md
+    about: Never file a vulnerability as a public issue. Email security@zovos.ai — see our security policy.
+  - name: Account, billing, or urgent production support
+    url: mailto:support@zovos.ai
+    about: Email support@zovos.ai. Use this for anything urgent, contractual, or involving your tenant's data — not a public issue.
+  - name: Something that contains sensitive information
+    url: mailto:support@zovos.ai
+    about: If reproducing the problem needs customer names, account data, screenshots of live data, or credentials, email support@zovos.ai instead of filing here.
+  - name: Product information
+    url: https://zovos.ai
+    about: What the Zovos platform does, pricing, and integrations.
